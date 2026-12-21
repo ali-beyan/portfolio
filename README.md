@@ -10,7 +10,7 @@ Open index.html in a browser. No build step, analytics or third-party scripts. D
 - Archery club website. A summary of completed coursework.
 - Premier League predictions. A final-year proposal.
 
-The portfolio and calculator were created with AI assistance. The original coursework is separate.
+The archery club coursework is kept separately from this site.
 
 ## Files
 

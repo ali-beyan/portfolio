@@ -1,5 +1,8 @@
-for (const trigger of document.querySelectorAll('[data-open]')) {
+﻿for (const trigger of document.querySelectorAll('[data-open]')) {
   const dialog = document.getElementById(trigger.dataset.open);
+  const heading = dialog.querySelector('h2');
+  heading.id = dialog.id + '-title';
+  dialog.setAttribute('aria-labelledby', heading.id);
   const close = document.createElement('button');
   close.className = 'close';
   close.textContent = '×';
@@ -8,27 +11,6 @@ for (const trigger of document.querySelectorAll('[data-open]')) {
   dialog.append(close);
   trigger.onclick = () => dialog.showModal();
 }
-
-function subnet(value) {
-  const match = value.trim().match(/^((?:\d{1,3}\.){3}\d{1,3})\/(\d{1,2})$/);
-  const error = 'Enter an address like 192.168.1.42/26. Use octets from 0 to 255 and a prefix from 0 to 32.';
-  if (!match || +match[2]>32) return error;
-  const parts = match[1].split('.');
-  if (parts.some(n => +n>255 || String(+n)!==n)) return error;
-  const address = parts.reduce((sum,n)=>sum*256+Number(n),0);
-  const size = 2**(32-Number(match[2]));
-  const first = Math.floor(address/size)*size;
-  const last = first+size-1;
-  const ip = n => [24,16,8,0].map(shift => (n>>>shift)&255).join('.');
-  return ['Network: '+ip(first), 'Mask: '+ip(2**32-size),
-    size>2 ? 'Broadcast: '+ip(last) : 'Broadcast: none',
-    size>2 ? 'Usable hosts: '+(size-2).toLocaleString('en-GB') : size===2 ? 'Point-to-point endpoints: 2' : 'Single host route',
-    size>1 ? 'Range: '+ip(first+(size>2))+ ' – '+ip(last-(size>2)) : ''
-  ].join('\n');
-}
-const calculate = () => document.querySelector('output').textContent=subnet(document.querySelector('#cidr').value);
-document.querySelector('#calc').onsubmit = e => {e.preventDefault();calculate()};
-calculate();
 
 // Sweep a circular wire mesh along a trefoil. Sort faces back to front.
 const canvas = document.querySelector('canvas');

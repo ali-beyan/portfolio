@@ -1,4 +1,4 @@
-*{box-sizing:border-box}
+﻿*{box-sizing:border-box}
 :root{--paper:#faf9f6;--ink:#191a19;--accent:#fa5024;--rule:#cdcec8}
 html{scroll-behavior:smooth;background:var(--paper);color:var(--ink);font:16px "Segoe UI",sans-serif}
 body{width:min(86%,1180px);margin:auto}
@@ -49,6 +49,10 @@ footer .actions a:last-child{margin-left:auto}
 dialog{width:min(92%,550px);padding:50px 32px 30px;border:0;border-radius:10px;background:var(--paper);color:inherit}
 dialog::backdrop{background:#1119}
 dialog h2{font-size:32px;margin-bottom:18px}dialog p{margin:14px 0}
+.close{position:absolute;right:9px;top:6px;font-size:26px;width:40px;text-align:center}
+.radar{background:#291e24}
+.grid{align-items:start;row-gap:36px}
+strong{display:flex;justify-content:space-between;gap:8px}
 .close{position:absolute;right:9px;top:6px;font-size:26px;width:40px;text-align:center}
 input,output{font:16px/1.7 Consolas,monospace;width:100%;display:block;padding:10px;margin:10px 0;white-space:pre-line}
 output{background:#e9e8e1;font-size:14px}

@@ -33,7 +33,7 @@ figcaption{left:0;padding:6px;color:#595b56;font-size:11px}
 #spin{right:0;border:1px solid #999;border-radius:50%;width:42px;height:42px;text-align:center;font:24px sans-serif}
 section:not(.hero),footer{border-top:1px solid var(--rule);padding:40px 0 76px}
 h2{font-size:clamp(32px,3vw,46px);font-weight:600;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .art{overflow:hidden;border-radius:7px}
 .art svg{width:100%;display:block;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 button:hover .art svg{transform:scale(1.07)}

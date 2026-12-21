@@ -7,10 +7,8 @@ Open index.html in a browser. No build step, analytics or third-party scripts. D
 ## Projects
 
 - IPv4 subnet calculator. Try 192.168.1.42/26 for a network ending in .0 and broadcast ending in .63. A /31 represents two endpoints and a /32 a single route.
-- Archery club website. A summary of completed coursework.
 - Premier League predictions. A final-year proposal.
 
-The archery club coursework is kept separately from this site.
 
 ## Files
 
